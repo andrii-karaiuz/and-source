@@ -8,7 +8,7 @@ import webbrowser
 
 # This distribution is a local desktop application only.
 for key in ("CM_ORIGIN", "CM_ALT_ORIGIN", "CM_PUBLIC", "AND_OPENAI_APP", "AND_GITHUB_APP",
-            "AND_GITHUB_PRIVATE_KEY", "AND_INVITES", "CONTAINER_APP_NAME", "WEBSITE_SITE_NAME"):
+            "AND_GITHUB_PRIVATE_KEY", "CM_INVITES", "CONTAINER_APP_NAME", "WEBSITE_SITE_NAME"):
     os.environ.pop(key, None)
 
 if not getattr(sys, "frozen", False):

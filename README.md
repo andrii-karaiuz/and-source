@@ -18,6 +18,7 @@
 Репозиторій закритий. Для доступу лише на читання адміністратор надає окремий SSH deploy key на кожен комп’ютер. Створіть ключ у PowerShell
 
 ```powershell
+New-Item -ItemType Directory -Force "$env:USERPROFILE/.ssh" | Out-Null
 ssh-keygen -t ed25519 -C "And source read-only" -f "$env:USERPROFILE/.ssh/and-source"
 Get-Content "$env:USERPROFILE/.ssh/and-source.pub"
 ```
