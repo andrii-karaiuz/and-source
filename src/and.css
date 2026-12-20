@@ -1,0 +1,253 @@
+.brand {
+  font-size: 26px;
+  letter-spacing: -1.2px;
+}
+.brand img {
+  width: 76px;
+  height: 42px;
+  box-shadow: none;
+  border-radius: 0;
+  margin: 0;
+}
+:root {
+  --gradient: linear-gradient(110deg, #b22ae4 0%, #842ff3 44%, #4559ec 100%);
+  --purple: #7337ec;
+  --lav: #f4edff;
+}
+:root.dark {
+  --purple: #b591ff;
+  --lav: #362955;
+}
+.top nav .active:after,
+.cursor {
+  background: var(--gradient);
+}
+.choose {
+  background: linear-gradient(110deg, #bf36e909, #5b52ff0b);
+  border-color: #af8df9;
+}
+.listening i {
+  background: linear-gradient(#d391f9, #a78afd, #849cfe);
+}
+.primary {
+  box-shadow: 0 3px 9px #783ce32e;
+}
+.auth .brand {
+  justify-content: center;
+}
+.dark .brand img {
+  filter: brightness(1.55);
+}
+.auth {
+  display: grid;
+  min-height: 100dvh;
+  place-items: center;
+  background: radial-gradient(ellipse at top, var(--lav), transparent 70%);
+}
+.auth form,
+.imports form {
+  display: grid;
+  gap: 15px;
+}
+.auth form {
+  width: min(420px, 94vw);
+  padding: 36px;
+}
+.auth h1 {
+  font-size: 23px;
+  letter-spacing: -0.6px;
+}
+.auth a {
+  font-size: 13px;
+  text-align: center;
+}
+.auth input,
+.imports input {
+  background: var(--hint);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px;
+}
+.imports {
+  display: flex;
+  align-items: start;
+  gap: 12px;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+}
+.imports label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  cursor: pointer;
+}
+.imports details,
+.imports label.outline {
+  margin: 0;
+}
+.imports details {
+  padding: 11px 15px;
+  flex: 1;
+}
+.imports form {
+  margin-top: 14px;
+}
+.connectionInfo {
+  padding: 12px;
+  background: var(--hint);
+  border-radius: 10px;
+  display: grid;
+  gap: 6px;
+  overflow-wrap: anywhere;
+}
+.connectionInfo p {
+  font-size: 12px;
+}
+.auth button,
+.imports button {
+  justify-self: stretch;
+}
+.dialogBody .row {
+  flex-wrap: wrap;
+}
+.dialogBody .row b {
+  overflow-wrap: anywhere;
+}
+.imports,
+.study,
+.savedProjects {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.savedProjects {
+  color: var(--text);
+  margin-bottom: 14px;
+  font-size: 13px;
+  gap: 6px;
+}
+.savedProjects select,
+.repoFields select,
+.projectAsk input {
+  width: 100%;
+  min-width: 0;
+  background: var(--panel);
+  padding: 11px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 14px;
+  color: var(--ink);
+}
+.repoFields,
+.projectAsk {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: minmax(0, 2fr) minmax(100px, 1fr) auto;
+}
+.projectAsk {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+.study {
+  background: var(--hint);
+  border: 1px solid var(--line);
+  padding: 18px;
+  border-radius: 14px;
+  margin: 14px 0;
+  font-size: 13px;
+  color: var(--text);
+}
+.study h3,
+.study .row span,
+.working,
+.memoryStatus {
+  color: var(--purple);
+}
+.study h3,
+.study label,
+.working,
+.studyActions,
+.sourceButtons {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.study label {
+  cursor: pointer;
+}
+.studyActions,
+.sourceButtons {
+  flex-wrap: wrap;
+}
+.study .row {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.study small {
+  font-size: 12px;
+  line-height: 1.55;
+}
+.study .outline,
+.sourceButtons .outline,
+.study details,
+.study p {
+  margin: 0;
+}
+.study details {
+  background: var(--panel);
+  padding: 12px;
+}
+.study article {
+  margin-top: 14px;
+  font-size: 14px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+}
+.study .forget {
+  justify-self: start;
+  color: var(--sub);
+  font-size: 12px;
+}
+.study .forget:hover {
+  color: var(--red);
+}
+.study progress {
+  width: 100%;
+  height: 7px;
+  border: 0;
+  border-radius: 9px;
+  overflow: hidden;
+  accent-color: var(--purple);
+}
+.study progress::-webkit-progress-bar {
+  background: var(--line);
+}
+.study progress::-webkit-progress-value {
+  background: var(--gradient);
+}
+.memoryStatus {
+  justify-content: start;
+  margin: 5px 22px 10px;
+  min-width: 0;
+  font-size: 12px;
+  gap: 6px;
+  padding: 4px 0;
+}
+.memoryStatus svg {
+  height: 16px;
+  width: 16px;
+  flex-shrink: 0;
+}
+@media (max-width: 1000px) {
+  .repoFields,
+  .projectAsk {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 520px) {
+  .imports {
+    display: grid;
+  }
+  .brand img {
+    width: 48px;
+  }
+}

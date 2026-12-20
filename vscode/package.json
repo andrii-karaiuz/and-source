@@ -1,0 +1,16 @@
+{
+  "name": "codementor-live",
+  "publisher": "codementor-local",
+  "displayName": "CodeMentor Live",
+  "description": "Share the active relative file name and selected line range with a paired local CodeMentor tab.",
+  "version": "1.2.0",
+  "engines": { "vscode": "^1.85.0" },
+  "main": "./extension.cjs",
+  "categories": ["Other"],
+  "contributes": {
+    "commands": [
+      {"command": "codementor.connect", "title": "CodeMentor Live: Connect"},
+      {"command": "codementor.disconnect", "title": "CodeMentor Live: Disconnect"}
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "And: setup",
+      "type": "process",
+      "command": "cmd.exe",
+      "args": ["/d", "/c", "setup.cmd"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    }
+  ]
+}

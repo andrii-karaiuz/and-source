@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 232" fill="none" role="img" aria-label="ШІ-помічник And">
+ <defs>
+  <linearGradient id="ceramic" x1=".29" y1="0" x2=".73" y2="1">
+   <stop stop-color="#fff"/><stop offset=".43" stop-color="#f4faff"/><stop offset=".78" stop-color="#dce6f9"/><stop offset="1" stop-color="#a5b2dc"/>
+  </linearGradient>
+  <linearGradient id="ear" x1="0" y1="0" x2=".5" y2="1">
+   <stop stop-color="#d9e4ff"/><stop offset=".48" stop-color="#9caffa"/><stop offset="1" stop-color="#5565c3"/>
+  </linearGradient>
+  <linearGradient id="deep" x1=".25" y1="0" x2=".67" y2="1">
+   <stop stop-color="#425585"/><stop offset=".5" stop-color="#222e53"/><stop offset="1" stop-color="#101a3f"/>
+  </linearGradient>
+  <linearGradient id="shine" x2=".3" y2="1"><stop stop-color="white" stop-opacity=".46"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+  <radialGradient id="orb" cx=".34" cy=".25" r=".75"><stop stop-color="#e5fffb"/><stop offset=".45" stop-color="#65f4da"/><stop offset="1" stop-color="#00acbf"/></radialGradient>
+  <linearGradient id="accent" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#c249ff"/><stop offset="1" stop-color="#445af6"/></linearGradient>
+  <filter id="blur" x="-100%" width="300%" y="-100%" height="300%"><feGaussianBlur stdDeviation="5"/></filter>
+  <path id="star" d="M0-12Q1-1 11 0Q1 1 0 12Q-1 1-11 0Q-1-1 0-12"/>
+ </defs>
+ <ellipse cx="147" cy="216" rx="49" ry="5" fill="#6374be" opacity=".28" filter="url(#blur)"/>
+ <use href="#star" transform="translate(54 94) scale(.73)" fill="#6b83fa"/>
+ <use href="#star" transform="translate(244 55) scale(1.03)" fill="#29ceb9"/>
+ <use href="#star" transform="translate(235 178) scale(.6)" fill="#9166f2"/>
+ <circle cx="72" cy="58" r="3" fill="#5bdbcf"/><circle cx="251" cy="84" r="2.4" fill="#aba1ff"/>
+ <g transform="rotate(5 150 146)">
+ <path d="M109 151C87 144 68 177 78 188C90 200 115 170 118 160" fill="url(#ceramic)" stroke="#b8c9ef" stroke-width="1.6"/>
+ <path d="M188 151C208 152 215 119 222 118C238 113 242 143 222 161Q203 180 186 161" fill="url(#ceramic)" stroke="#b8c9ef" stroke-width="1.6"/>
+ <path d="M108 155Q104 131 140 129L173 131Q203 133 190 166C182 186 172 201 148 201C126 201 114 181 108 155Z" fill="url(#ceramic)" stroke="#b2c2e2" stroke-width="1.6"/>
+ <path d="M111 152Q146 174 192 146L191 136H110Z" fill="#7c90ca" opacity=".47"/>
+ <path d="M139 174H135V186H139M141 186L146 174M149 180H152M155 174L160 186M162 174H166V186H162" stroke="url(#accent)" stroke-width="2.5"/>
+ </g>
+ <g transform="rotate(-7 150 97)">
+ <path d="M152 51L164 21" stroke="#7084bf" stroke-width="6" stroke-linecap="round"/>
+ <circle cx="165" cy="21" r="9" fill="url(#orb)" stroke="#5ed1da"/>
+ <rect x="62" y="78" width="37" height="50" rx="16" fill="url(#ear)" stroke="#818dcb" stroke-width="1.4"/>
+ <rect x="199" y="78" width="37" height="50" rx="16" fill="url(#ear)" stroke="#818dcb" stroke-width="1.4"/>
+ <path d="M69 92V107M229 93V108" stroke="#96fff8" stroke-linecap="round" stroke-width="4"/>
+ <path d="M76 96C76 52 103 39 150 39C197 39 222 54 222 97C222 138 193 151 150 151C106 151 76 137 76 96Z" fill="url(#ceramic)" stroke="#adc1e8" stroke-width="1.7"/>
+ <path d="M89 68Q100 43 154 43Q191 44 204 59" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+ <path d="M88 99C88 78 101 67 124 66L173 66C198 67 210 78 210 99C210 126 184 136 149 136C113 136 88 126 88 99Z" fill="url(#deep)" stroke="#899eca" stroke-width="3.2"/>
+ <path d="M96 96Q95 73 125 71L175 71Q192 72 199 82Q153 74 96 96Z" fill="url(#shine)"/>
+ <g fill="#59ffe5" filter="url(#blur)" opacity=".7"><rect x="117" y="86" width="13" height="25" rx="7"/><rect x="170" y="86" width="13" height="25" rx="7"/></g>
+ <g fill="#92fff2"><rect x="117" y="86" width="12" height="23" rx="6"/><rect x="170" y="86" width="12" height="23" rx="6"/></g>
+ <path d="M141 111Q149 120 157 111" stroke="#83fff0" stroke-width="3.8" stroke-linecap="round"/>
+ <path d="M110 112L108 116M115 112L113 116M185 112L183 116M190 112L188 116" stroke="#ffb9cd" stroke-width="2.1" stroke-linecap="round"/>
+ </g>
+ <path d="M243 119L254 111M247 130L261 128" stroke="#6d82fa" stroke-width="3.4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,169 @@
+.composeArea form.composeBox {
+  flex-wrap: wrap;
+  padding-left: 12px;
+  gap: 10px;
+  position: relative;
+}
+.composeBox.dropReady {
+  border: 1px dashed var(--brand);
+  background: var(--wash);
+}
+.addFile {
+  display: flex;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  color: var(--ink);
+  background: var(--soft);
+}
+.addFile svg {
+  width: 22px;
+  height: 22px;
+}
+.addFile:hover,
+.addFile:focus-visible {
+  background: var(--wash);
+  color: var(--brand);
+}
+.fileTray,
+.sentFiles {
+  display: flex;
+  gap: 8px;
+  overflow: auto;
+  flex: 0 0 100%;
+  padding: 2px 0 5px;
+}
+.fileTile {
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  padding: 6px;
+  background: var(--soft);
+  flex: none;
+  max-width: 100%;
+}
+.fileTile button:first-child {
+  justify-content: flex-start;
+  text-align: left;
+}
+.fileTile svg {
+  color: var(--brand);
+  margin: 0 5px;
+}
+.fileTile img,
+.sentFiles img {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.fileTile span {
+  max-width: 126px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  font-size: 13px;
+  font-weight: 550;
+}
+.fileTile small {
+  display: block;
+  font-weight: 400;
+  color: var(--sub);
+  margin-top: 3px;
+}
+.fileTile button + button {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+}
+.fileTile button + button:hover {
+  background: var(--line);
+}
+.fileTile button + button svg {
+  width: 16px;
+  color: var(--sub);
+}
+.sentFiles {
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  white-space: normal;
+}
+.sentFiles small {
+  font-size: 12px;
+  line-height: 1.4;
+  max-width: 190px;
+}
+dialog.fileDialog {
+  max-width: min(94vw, 1100px);
+  max-height: 95dvh;
+}
+.fileDialog header {
+  justify-content: space-between;
+  overflow-wrap: anywhere;
+}
+.fileDialog pre {
+  margin: 0;
+  max-height: 65dvh;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+.cropSurface {
+  position: relative;
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  overflow: hidden;
+  justify-self: center;
+  max-width: 100%;
+  border-radius: 5px;
+}
+.cropSurface img {
+  display: block;
+  max-width: 100%;
+  max-height: 60dvh;
+  width: auto;
+  pointer-events: none;
+}
+.selectionRect {
+  position: absolute;
+  pointer-events: none;
+  box-shadow: 0 0 0 150vmax #06091b99;
+  outline: 2px solid #9865ff;
+  outline-offset: -2px;
+  border: 1px solid #fff;
+}
+.fileDialog footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.fileDialog footer button {
+  width: auto;
+  padding-inline: 14px;
+  height: 43px;
+}
+.fileDialog footer .text {
+  margin-right: auto;
+}
+@media (max-width: 560px) {
+  .fileDialog section {
+    padding: 14px;
+  }
+  .fileDialog footer button {
+    font-size: 13px;
+    height: 38px;
+  }
+  .composeArea form.composeBox {
+    gap: 6px;
+    padding: 8px;
+  }
+  .composeBox textarea {
+    font-size: 14px;
+  }
+}
